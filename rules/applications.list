@@ -1,5 +1,7 @@
 PROCESS-NAME,/Applications/AnyDesk.app/
 PROCESS-NAME,/Applications/ChatGPT.app/
-PROCESS-NAME,/Applications/Claude.app/
+PROCESS-NAME,/*/Claude.app/*
+PROCESS-NAME,/*/claude.app/*
 PROCESS-NAME,/Applications/Cursor.app/
+PROCESS-NAME,/*/junie.app/*
 PROCESS-NAME,/Applications/PyCharm.app/
